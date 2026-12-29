@@ -1,5 +1,9 @@
 # 莫雯卓越工具助手（SplendorousToolsHelper）
-
+面向 FFXIV 莫雯卓越工具任务的全流程辅助插件，支持 8 个生产职业与 3 个采集职业；可自动接取任务、推进剧情、计算材料，并联动 Artisan、GatherBuddyReborn、MissFisher 完成制作、采集、钓鱼的兑换与交付。                                         库链：https://raw.githubusercontent.com/xixiandhxk/SplendorousToolsHelper/refs/heads/main/repo.json                                         ## ⭐ 插件功能
+🧭 一键全流程：自动定位当前职业的下一阶段任务，接取任务、推进剧情、交付并衔接下一任务，无需反复手动操作。
+🧮 材料与进度：自动计算任务组件、收藏品和材料需求，并分别显示持有、折算部件和已兑换部件数量。
+🛠️ 制作 / 采集 / 钓鱼：材料充足时由 Artisan 自动制作；由 GatherBuddyReborn 自动采集、MissFisher 自动钓鱼。
+💱 兑换与交付：达到任务数量后自动前往NPC兑换收藏品，并交付任务；支持 Navex（只适配了这个）/ vnavmesh（NavexBridge版） 寻路以及 Lifestream 跨区域传送。
 ## 使用注意事项
 - 使用前先切换到要做卓越工具的职业，并确保已安装且启用 Artisan、GatherBuddyReborn、MissFisher、Navex、 vnavmesh（NavexBridge版）、Lifestream 等依赖，卓越工具兑换好放到背包或兵装库里，不要保存在套装内，开始后卓越工具会自动换上。
 - 自动跳过剧情动画、自动修理、自动强心剂只在“一键自动流程”运行期间实际生效；流程未运行或结束后不会触发，但勾选状态会保留。自动任务中手动取消勾选后，下一次一键自动流程不会重新启用，“停止自动流程”只在有自动任务运行时可用；停止后这些自动功能会暂停，不需要再逐个取消勾选。。
