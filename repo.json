@@ -5,7 +5,7 @@
     "Punchline": "自动推进莫雯卓越工具任务，整合 Artisan 制作、Quinnana 兑换与 Chora-Zoi 交付。",
     "Description": "面向 FFXIV 莫雯卓越工具（Splendorous Tools）的任务辅助插件：自动接取任务、推进剧情、计算收藏品与材料，通过 Artisan 制作，自动完成 Quinnana 兑换和 Chora-Zoi 交付。支持 8 个生产职业与 3 个采集职业的按职业进度跟踪、紫票兑换、任务链、数据自检和依赖诊断；移动支持 Navex（优先）/ vnavmesh（备用）。",
     "InternalName": "SplendorousToolsHelper",
-    "AssemblyVersion": "2.3.1",
+    "AssemblyVersion": "2.3.3",
     "TestingAssemblyVersion": null,
     "RepoUrl": "https://github.com/xixiandhxk/SplendorousToolsHelper",
     "ApplicableVersion": "any",
@@ -17,10 +17,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/xixiandhxk/SplendorousToolsHelper/main/SplendorousToolsHelper-2.3.1.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/xixiandhxk/SplendorousToolsHelper/main/SplendorousToolsHelper-2.3.3.zip",
     "DownloadLinkTesting": null,
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/xixiandhxk/SplendorousToolsHelper/main/SplendorousToolsHelper-2.3.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/xixiandhxk/SplendorousToolsHelper/main/SplendorousToolsHelper-2.3.3.zip",
     "IconUrl": "https://files.sugi.moe/uo1q0qw2.png",
-    "LastUpdate": "1798556013"
+    "LastUpdate": "1798558172"
   }
 ]
